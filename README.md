@@ -13,7 +13,6 @@
   <br /><br />
 
   <a href="https://github.com/hanjala2P">
-    <img src="https://github-readme-stats.vercel.app/api?username=hanjala2P&show_icons=true&theme=tokyonight&hide_border=true" alt="Avatar Card" height="0" />
     <img src="https://github.com/user-attachments/assets/6aba7c5b-a562-43cb-b6eb-8a74ac37c253" alt="Hanjala's Profile" width="140" height="140" style="border-radius: 50%; object-fit: cover; border: 3px solid #38BDF8;" />
   </a>
 
@@ -61,15 +60,11 @@
 
 ---
 
-## 📊 GitHub Activity & Trophies
+## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hanjala2P&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6" alt="GitHub Trophies" />
-  <br /><br />
   <img src="https://github-readme-stats.vercel.app/api?username=hanjala2P&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hanjala2P&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hanjala2P&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution Graph" />
 </div>
 
 ---
