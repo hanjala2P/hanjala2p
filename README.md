@@ -4,7 +4,7 @@
   </a>
 
   <h1>Hi there 👋, I'm Hanjala</h1>
-  <p><strong>UI/UX Designer · MERN Stack Engineer · Cloud & Deployment Enthusiast</strong></p>
+  <p><strong>UI/UX Designer · Full-Stack MERN Engineer · Cloud & Deployment Enthusiast</strong></p>
 
   <p>
     <a href="https://explorify-64b2e.web.app">
@@ -23,7 +23,7 @@
 - 🎓 **Education:** 8th Semester student at **Sirajganj Polytechnic Institute**.
 - 💼 **Industrial Attachment:** Gaining real-world production experience at **BD Calling**.
 - 🎨 **UI/UX Foundation:** Completed professional UI/UX design training from **Ostad** (2023), focused on responsive web & mobile interfaces, design systems, and AI-assisted workflows.
-- 💻 **Full-Stack Journey:** Completed MERN Stack development at **Programming Hero** (2025), building scalable apps with **JavaScript** & **TypeScript**.
+- 💻 **Full-Stack Journey:** Completed MERN Stack development at **Programming Hero** (2025), building end-to-end apps with **JavaScript** & **TypeScript**.
 - ☁️ **Backend, Media & Deployment:** Hands-on experience with **AWS EC2** deployments, `multipart/form-data` image upload pipelines (`Multer` / validation handling), JWT refresh flows, and **Firebase Hosting**.
 
 ---
@@ -32,7 +32,7 @@
 
 | Project / Area | What I Built | Stack |
 | :--- | :--- | :--- |
-| **[Explorify](https://explorify-64b2e.web.app)** | Stays/rooms platform with profile & avatar upload sync, optimistic wishlist, React Query caching, and front-desk earnings ledger | React, Vite, TanStack Query, Axios, Firebase |
+| **[Explorify](https://explorify-64b2e.web.app)** | End-to-end full-stack & UI/UX build — user flows, responsive screens, profile/avatar upload sync, optimistic wishlist, React Query caching, auth & API integration, and front-desk earnings ledger | Figma, React, Vite, TanStack Query, Axios, Node.js, Express, MongoDB, Firebase |
 | **Cloud & Media Workflows** | End-to-end server deployment, `FormData` file validation, fallback API handling, and unified Axios interceptors | AWS EC2, Node.js, Express, Multer |
 
 ---
